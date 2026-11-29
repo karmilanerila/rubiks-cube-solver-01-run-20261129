@@ -15,7 +15,7 @@ A fast, deterministic Rubik's Cube solver for the [make.fun bounty](https://make
 
 ## Results
 
-Practice set (kit scorer): **648,970** — all 10 instances solved, solutions of 16–21 moves (par 14–16). The house baseline two-phase 1.0.0 scores 564,967 on the same set. On 20 random 16–18-move scrambles the solver averages 659 points per instance, all solved.
+Practice set (kit scorer): **719,354** — all 10 instances solved, solutions of 17–20 moves (par 14–16), up from V1's 648,970. The house baseline two-phase 1.0.0 scores 564,967 on the same set. A built-in self-test solves 30 random 16–18-move scrambles, all solved.
 
 ## Running it
 
@@ -25,7 +25,7 @@ Node 22 or later, no dependencies, no network:
 MAKEFUN_INPUT_DIR=practice/input MAKEFUN_OUTPUT_DIR=out node main.ts
 ```
 
-It reads `<input>/<id>/cube.txt` for every instance directory and writes `<output>/<id>/solution.txt` (moves separated by whitespace, half-turn metric). One run takes about 5 seconds for a 10-cube set, well inside the 60-second wall budget.
+It reads `<input>/<id>/cube.txt` for every instance directory and writes `<output>/<id>/solution.txt` (moves separated by whitespace, half-turn metric). One run takes about 28 seconds for a 10-cube set, well inside the 60-second wall budget.
 
 ## License
 
