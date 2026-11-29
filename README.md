@@ -15,7 +15,7 @@ A fast, deterministic Rubik's Cube solver for the [make.fun bounty](https://make
 
 ## Results
 
-Practice set (kit scorer): **719,354** — all 10 instances solved, solutions of 17–20 moves (par 14–16), up from V1's 648,970. The house baseline two-phase 1.0.0 scores 564,967 on the same set. A built-in self-test solves 30 random 16–18-move scrambles, all solved.
+Practice set (kit scorer): **720,319** — all 10 instances solved, solutions of 16–20 moves (par 14–16), up from V2's 719,354 and V1's 648,970. The house baseline two-phase 1.0.0 scores 564,967 on the same set. A local check solves 20 random 16–18-move scrambles, all solved (average 17.5 moves).
 
 ## Running it
 
